@@ -22,3 +22,6 @@ npm run build
 Resultado esperado: quatro testes aprovados e `dist/index.html` criado. Este projeto não utiliza Vite nem React e não baixa dependências npm. O build organiza os arquivos estáticos em `dist/`; não realiza compilação ou bundling de framework.
 
 O Dockerfile, o .dockerignore e os workflows serão construídos durante a prática. Siga o roteiro entregue pelo professor. Não altere os testes para forçar aprovação. Não versione dist/ ou node_modules/.
+
+## Site
+https://jorge-siqueira-serrao.github.io/jornada-fullstack/
